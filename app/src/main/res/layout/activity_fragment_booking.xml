@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF"
+    tools:ignore="ExtraText">
+
+    <!-- SKIP -->
+    <TextView
+        android:id="@+id/skipText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:text="Passer"
+        android:textColor="@color/violet_clair"
+        android:textSize="14sp"
+        android:gravity="end"
+        android:padding="4dp"
+        android:textAlignment="viewEnd" />
+
+    <!-- Titre -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hôtels Tunisie"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:layout_marginTop="80dp" />
+
+    <!-- Sous-titre -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Votre portail pour des séjours confortables et des réservations rapides."
+        android:textSize="16sp"
+        android:gravity="center"
+        android:textColor="#555555"
+        android:layout_marginTop="10dp" />
+
+    <!-- Illustration -->
+
+    <!-- Texte bas -->
+
+    <ImageView
+        android:layout_width="220dp"
+        android:layout_height="154dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="40dp"
+        android:src="@drawable/ic_hotel" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Découvrez les meilleurs hôtels en Tunisie, comparez les offres et effectuez vos réservations en toute sécurité."
+        android:textSize="15sp"
+        android:gravity="center"
+        android:textColor="#606060"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>

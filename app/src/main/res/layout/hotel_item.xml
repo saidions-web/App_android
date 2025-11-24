@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    tools:context=".HotelAdapter">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imgHotel"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Photo de l'hôtel"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@drawable/hotell" />
+
+        <ImageButton
+            android:id="@+id/btnFavorite"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_heart_outline"
+            android:contentDescription="Favoris"
+            app:tint="@color/favorite_outline"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_margin="16dp" />
+
+        <TextView
+            android:id="@+id/tvHotelName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Nom Hôtel"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/imgHotel" />
+        <RatingBar
+            android:id="@+id/ratingStars"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:stepSize="1"
+            android:isIndicator="true"
+            android:layout_marginTop="6dp"
+            android:progressTint="@color/yellow_star"
+            android:progressTintMode="src_in"
+            android:secondaryProgressTint="@color/yellow_star"
+            android:indeterminateTint="@color/yellow_star"/>
+
+
+        <TextView
+            android:id="@+id/tvHotelCity"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Ville"
+            android:textSize="14sp"
+            android:textColor="@color/gray_dark"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvHotelName" />
+
+        <LinearLayout
+            android:id="@+id/descContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvHotelCity">
+
+            <TextView
+                android:id="@+id/tvHotelDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Description de l'hôtel..."
+                android:textSize="14sp"
+                android:maxLines="3"
+                android:ellipsize="end"
+                android:textIsSelectable="true" />
+
+            <TextView
+                android:id="@+id/btnExpandDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Voir plus"
+                android:textSize="14sp"
+                android:textColor="@color/violet_clair"
+                android:visibility="gone"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Prix sur demande"
+            app:chipBackgroundColor="@color/gray_light"
+            android:padding="8dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/descContainer"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnReserve"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Réserver"
+            android:textSize="16sp"
+            android:backgroundTint="@color/violet_clair"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/chipPrice"
+            android:layout_marginTop="8dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>
